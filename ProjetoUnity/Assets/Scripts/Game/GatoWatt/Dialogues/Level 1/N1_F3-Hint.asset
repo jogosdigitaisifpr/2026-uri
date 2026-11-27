@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddc0f64c466724c44a506ca756b4d736, type: 3}
+  m_Name: N1_F3-Hint
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  sequenceName: N1_F3-Hint
+  lines:
+  - speakerName: GatoWatt
+    text: "Diferente da fila \xFAnica, no circuito em paralelo a corrente el\xE9trica
+      precisa encontrar m\xFAltiplos caminhos para se dividir entre as duas l\xE2mpadas."
+    mascotPose: 1
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Use os pontos de conex\xE3o da mesa para ramificar os fios, criando uma
+      rota independente para cada l\xE2mpada ligada aos mesmos pontos de distribui\xE7\xE3o
+      da fonte."
+    mascotPose: 1
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Quer saber se deu certo? Pense assim: em paralelo, se voc\xEA desconectar
+      uma das l\xE2mpadas, a outra ainda deve ter um caminho fechado para continuar
+      acesa!"
+    mascotPose: 1
+    highlightTargetID: 

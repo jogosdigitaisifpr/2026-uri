@@ -1,0 +1,119 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddc0f64c466724c44a506ca756b4d736, type: 3}
+  m_Name: N1_F1-Start
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  sequenceName: N1_F1-Start
+  lines:
+  - speakerName: GatoWatt
+    text: "Bem-vindo! Eu me chamo GatoWatt e serei seu instrutor durante nossa aventura
+      pela eletrodin\xE2mica."
+    mascotPose: 0
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Vamos come\xE7ar entendendo a interface."
+    mascotPose: 0
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Aqui na lateral esquerda fica o seu Invent\xE1rio. \xC9 nele que todos
+      os componentes ficam guardados para voc\xEA selecionar e posicionar na mesa
+      de constru\xE7\xE3o."
+    mascotPose: 1
+    highlightTargetID: Inventory
+  - speakerName: GatoWatt
+    text: "Vamos conhecer cada um desses componentes! Esta \xE9 a Fonte de Tens\xE3o,
+      respons\xE1vel por fornecer a energia el\xE9trica necess\xE1ria para o circuito."
+    mascotPose: 1
+    highlightTargetID: VoltageSource_Slot
+  - speakerName: GatoWatt
+    text: "Este \xE9 o Interruptor. Ele funciona como uma ponte m\xF3vel: quando
+      est\xE1 aberto, interrompe o circuito; quando est\xE1 fechado, permite a passagem
+      da corrente."
+    mascotPose: 1
+    highlightTargetID: Switch_Slot
+  - speakerName: GatoWatt
+    text: "Este \xE9 o Resistor. Sua fun\xE7\xE3o \xE9 oferecer resist\xEAncia \xE0
+      passagem da corrente el\xE9trica e controlar a energia no circuito."
+    mascotPose: 1
+    highlightTargetID: Resistor_Slot
+  - speakerName: GatoWatt
+    text: "Esta \xE9 a L\xE2mpada. Ela funciona como uma carga que transforma a energia
+      el\xE9trica recebida em energia luminosa."
+    mascotPose: 1
+    highlightTargetID: Lamp_Slot
+  - speakerName: GatoWatt
+    text: "Vale saber que, na realidade, a l\xE2mpada possui comportamento n\xE3o
+      \xF4hmico, pois sua resist\xEAncia se altera conforme a temperatura aumenta."
+    mascotPose: 1
+    highlightTargetID: Lamp_Slot
+  - speakerName: GatoWatt
+    text: "Por\xE9m, por uma simplifica\xE7\xE3o did\xE1tica, aqui no jogo ela ser\xE1
+      tratada como um resistor \xF4hmico de resist\xEAncia constante. "
+    mascotPose: 1
+    highlightTargetID: Lamp_Slot
+  - speakerName: GatoWatt
+    text: "E este \xE9 o Amper\xEDmetro, que serve para medir a intensidade da corrente
+      el\xE9trica que atravessa um ponto do circuito. Fique atento: voc\xEA deve
+      conect\xE1-lo apenas em s\xE9rie, fazendo parte do caminho da corrente!"
+    mascotPose: 1
+    highlightTargetID: Ammeter_Slot
+  - speakerName: GatoWatt
+    text: "Este \xE9 o Volt\xEDmetro, usado para medir a diferen\xE7a de potencial
+      el\xE9trico entre dois pontos. Para fazer a leitura corretamente, lembre-se
+      de conect\xE1-lo apenas em paralelo com o trecho ou componente desejado!"
+    mascotPose: 1
+    highlightTargetID: Voltmeter_Slot
+  - speakerName: GatoWatt
+    text: Na lateral direita temos a nossa barra de ferramentas.
+    mascotPose: 1
+    highlightTargetID: ToolsBar
+  - speakerName: GatoWatt
+    text: "Este primeiro \xEDcone \xE9 o bot\xE3o de Menu, onde voc\xEA acessa as
+      configura\xE7\xF5es."
+    mascotPose: 1
+    highlightTargetID: Pause_Button
+  - speakerName: GatoWatt
+    text: "O segundo \xEDcone \xE9 o bot\xE3o de Ajuda. Se voc\xEA tiver d\xFAvidas
+      durante o desafio, basta clicar nele que eu apare\xE7o para dar uma dica!"
+    mascotPose: 1
+    highlightTargetID: Hint_Button
+  - speakerName: GatoWatt
+    text: "O terceiro \xEDcone abre a Janela Retr\xE1til de Objetivos, para voc\xEA
+      conferir suas metas a qualquer momento."
+    mascotPose: 1
+    highlightTargetID: ObjectivesPanel_Button
+  - speakerName: GatoWatt
+    text: "O quarto \xEDcone \xE9 o bot\xE3o de Reiniciar. Com ele, voc\xEA pode
+      limpar a mesa para recome\xE7ar do zero e rever a explica\xE7\xE3o da fase
+      sempre que quiser!"
+    mascotPose: 1
+    highlightTargetID: ResetPanel_Button
+  - speakerName: GatoWatt
+    text: "No centro da tela temos a Mesa, que \xE9 a sua \xE1rea principal de constru\xE7\xE3o
+      e testes do circuito."
+    mascotPose: 1
+    highlightTargetID: Grid_Manager
+  - speakerName: GatoWatt
+    text: "Ao clicar e arrastar entre os Pontos de Conex\xE3o espalhados pela mesa,
+      voc\xEA cria os fios condutores."
+    mascotPose: 1
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "E se voc\xEA precisar remover um fio, \xE9 simples: basta arrast\xE1-lo
+      para o lado oposto, retirando-o da \xE1rea de constru\xE7\xE3o!"
+    mascotPose: 1
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Agora \xE9 com voc\xEA! Seu objetivo nesta fase \xE9 montar um circuito
+      b\xE1sico e acender a l\xE2mpada. M\xE3os \xE0 obra!"
+    mascotPose: 0
+    highlightTargetID: 

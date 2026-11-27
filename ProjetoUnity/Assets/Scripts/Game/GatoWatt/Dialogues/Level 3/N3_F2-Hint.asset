@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddc0f64c466724c44a506ca756b4d736, type: 3}
+  m_Name: N3_F2-Hint
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  sequenceName: N1_F3-Hint
+  lines:
+  - speakerName: GatoWatt
+    text: "Conecte as duas fontes de tens\xE3o em s\xE9rie \u2014 uma logo ap\xF3s
+      a outra \u2014 e fique atento \xE0 polaridade: deixe os polos orientados na
+      mesma dire\xE7\xE3o para que as tens\xF5es se somem em vez de se subtra\xEDrem!"
+    mascotPose: 1
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Estruture o circuito formando duas malhas fechadas e posicione a l\xE2mpada
+      em um dos caminhos para que ela acenda."
+    mascotPose: 1
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Confira no painel de objetivos a pot\xEAncia nominal exigida (30W) e use
+      o volt\xEDmetro, o amper\xEDmetro e os resistores para dosar a energia at\xE9
+      a l\xE2mpada atingir exatamente esse valor!"
+    mascotPose: 1
+    highlightTargetID: 

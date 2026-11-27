@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{9e9b68be-95f8-48f0-95c6-931bad306b87}">
+		<property name="assetPath">
+			<value>mixkit-fairy-arcade-sparkle-866.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.4970975056689342</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{74ede22f-d50c-4a03-af81-8bf06df41c7f}</destination>
+		</relationship>
+	</object>
+</objects>

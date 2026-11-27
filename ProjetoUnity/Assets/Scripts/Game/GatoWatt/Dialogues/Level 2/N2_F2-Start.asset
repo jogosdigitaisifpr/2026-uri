@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddc0f64c466724c44a506ca756b4d736, type: 3}
+  m_Name: N2_F2-Start
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  sequenceName: N2_F1-Start
+  lines:
+  - speakerName: GatoWatt
+    text: "Bem-vindo \xE0 Fase 2! Hoje vamos explorar outra forma de calcular e entender
+      a pot\xEAncia el\xE9trica."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Ao alterar o valor da resist\xEAncia dos resistores que voc\xEA colocar
+      no circuito, a corrente muda e a intensidade da l\xE2mpada varia na mesma hora!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Para explicar essa rela\xE7\xE3o entre resist\xEAncia e corrente, temos
+      a f\xF3rmula P = R \xD7 I\xB2."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Aqui, a pot\xEAncia \"P\" \xE9 calculada multiplicando a resist\xEAncia
+      \"R\" pelo quadrado da corrente \"I\xB2\"."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Note um detalhe muito importante: como a corrente est\xE1 elevada ao quadrado,
+      pequenas altera\xE7\xF5es na corrente provocam altera\xE7\xF5es muito maiores
+      na pot\xEAncia!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Acompanhe a janela flutuante na tela. Ela agora exibe a f\xF3rmula P =
+      R \xD7 I\xB2 e atualizar\xE1 todos os valores em tempo real a cada modifica\xE7\xE3o
+      do seu circuito."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: FormulasPanel_Button
+  - speakerName: GatoWatt
+    text: "Seu desafio nesta fase \xE9 novamente fazer a l\xE2mpada atingir sua intensidade
+      m\xE1xima!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Confira a pot\xEAncia nominal da l\xE2mpada e use a janela flutuante para
+      orientar seus ajustes. M\xE3os \xE0 obra!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 

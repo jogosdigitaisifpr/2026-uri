@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddc0f64c466724c44a506ca756b4d736, type: 3}
+  m_Name: N1_F1-End
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  sequenceName: N1_F1-End
+  lines:
+  - speakerName: GatoWatt
+    text: "Incr\xEDvel! Voc\xEA fechou o circuito com sucesso e fez a l\xE2mpada
+      acender!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Voc\xEA aprendeu na pr\xE1tica que a corrente el\xE9trica precisa de um
+      caminho cont\xEDnuo para conseguir fluir."
+    mascotExpression: {fileID: 2072435314976881342, guid: 3d11cc17c2f97fd4f9de796184d89194, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Voc\xEA ganhara uma estrela para cada objetivo conclu\xEDdo. Essas estrelas
+      s\xE3o moedas que voc\xEA pode trocar por acess\xF3rios na Loja."
+    mascotExpression: {fileID: 2072435314976881342, guid: 3d11cc17c2f97fd4f9de796184d89194, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Aqui voc\xEA pode avaliar seu desempenho na fase atrav\xE9s das estrelas."
+    mascotExpression: {fileID: 2072435314976881342, guid: 3d11cc17c2f97fd4f9de796184d89194, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Quando quiser, acesse a Loja atrav\xE9s do Menu Inicial."
+    mascotExpression: {fileID: 2072435314976881342, guid: 3d11cc17c2f97fd4f9de796184d89194, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Mas o que aconteceria se coloc\xE1ssemos duas l\xE2mpadas em sequ\xEAncia
+      no mesmo caminho?"
+    mascotExpression: {fileID: 5852728900336063331, guid: abeb021e2ccf2e1478c8da1a50a39fcc, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Prepare-se, pois na pr\xF3xima fase vamos explorar o circuito em s\xE9rie!"
+    mascotExpression: {fileID: 2072435314976881342, guid: 3d11cc17c2f97fd4f9de796184d89194, type: 3}
+    highlightTargetID: 

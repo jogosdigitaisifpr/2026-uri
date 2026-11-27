@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 337a3dc9c8b7aa545957f4d9bfaa6ddc, type: 3}
+  m_Name: DefaultSkin
+  m_EditorClassIdentifier: Assembly-CSharp::MascotSkin
+  SkinName: Default
+  price: 0
+  shopSprite: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+  pose1: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+  pose2: {fileID: 2072435314976881342, guid: 3d11cc17c2f97fd4f9de796184d89194, type: 3}
+  pose3: {fileID: 5852728900336063331, guid: abeb021e2ccf2e1478c8da1a50a39fcc, type: 3}

@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddc0f64c466724c44a506ca756b4d736, type: 3}
+  m_Name: N3_F1-Start
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  sequenceName: N2_F1-Start
+  lines:
+  - speakerName: GatoWatt
+    text: "Bem-vindo ao N\xEDvel 3! Vamos dar um grande salto e explorar os circuitos
+      com duas malhas!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Uma malha nada mais \xE9 do que qualquer caminho fechado em um circuito
+      por onde a corrente el\xE9trica pode circular."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Quando um circuito possui mais de uma malha, surgem correntes independentes
+      percorrendo cada uma dessas al\xE7as."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "O ponto em que os caminhos das malhas se encontram e se conectam \xE9
+      chamado de n\xF3."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "J\xE1 o trecho que conecta dois n\xF3s e pertence a duas malhas ao mesmo
+      tempo \xE9 conhecido como ramo comum."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Para entender como a corrente el\xE9trica se comporta e se divide em cada
+      uma dessas partes, utilizamos as Leis de Kirchhoff!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "A Lei dos N\xF3s nos ensina que a soma das correntes que chegam a um n\xF3
+      \xE9 sempre igual \xE0 soma das correntes que saem dele."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "E a Lei das Malhas estabelece que a soma de todas as varia\xE7\xF5es de
+      tens\xE3o ao longo de um caminho fechado \xE9 igual a zero."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Agora \xE9 a sua vez de colocar esses conceitos em pr\xE1tica!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Seu desafio nesta fase \xE9 montar um circuito com duas malhas e acender
+      duas l\xE2mpadas com intensidade m\xE1xima, posicionando uma l\xE2mpada em
+      cada malha."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Lembre-se de consultar a pot\xEAncia nominal das l\xE2mpadas e utilizar
+      o volt\xEDmetro e o amper\xEDmetro para medir e ajustar as etapas do seu circuito.
+      M\xE3os \xE0 obra!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 

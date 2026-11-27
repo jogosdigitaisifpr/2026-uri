@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddc0f64c466724c44a506ca756b4d736, type: 3}
+  m_Name: N2_F3-End
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  sequenceName: N2_F1-End
+  lines:
+  - speakerName: GatoWatt
+    text: "Impressionante! Agora voc\xEA domina as tr\xEAs formas de analisar a pot\xEAncia
+      el\xE9trica: por corrente e tens\xE3o (P = I \xD7 U), por resist\xEAncia e
+      corrente ao quadrado (P = R \xD7 I\xB2), e por tens\xE3o ao quadrado e resist\xEAncia
+      (P = U\xB2 / R)."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Voc\xEA deu um show de aprendizado e experimenta\xE7\xE3o ao longo de
+      todo este n\xEDvel!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Continue praticando e explorando o laborat\xF3rio, pois novos e fascinantes
+      desafios de eletrodin\xE2mica surgir\xE3o muito em breve!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{8d81ca75-7742-4d16-824f-892547bbb192}">
+		<property name="assetPath">
+			<value>mixkit-coins-sound-2003.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.1021768707482993</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{74ede22f-d50c-4a03-af81-8bf06df41c7f}</destination>
+		</relationship>
+	</object>
+</objects>

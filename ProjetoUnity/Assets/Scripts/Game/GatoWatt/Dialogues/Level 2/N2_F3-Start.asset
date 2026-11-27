@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddc0f64c466724c44a506ca756b4d736, type: 3}
+  m_Name: N2_F3-Start
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  sequenceName: N2_F1-Start
+  lines:
+  - speakerName: GatoWatt
+    text: "Chegamos \xE0 terceira e \xFAltima fase do N\xEDvel 2! Pronto para completar
+      nosso estudo sobre pot\xEAncia el\xE9trica?"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Nesta fase, vamos observar como a tens\xE3o e a resist\xEAncia do circuito
+      interagem diretamente para determinar a pot\xEAncia."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Para entender essa rela\xE7\xE3o, apresento a f\xF3rmula P = U\xB2 / R."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Nesta f\xF3rmula, o quadrado da tens\xE3o (U\xB2) \xE9 diretamente proporcional
+      \xE0 pot\xEAncia: se a tens\xE3o sobe, a pot\xEAncia cresce rapidamente."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "J\xE1 a resist\xEAncia (R) est\xE1 dividindo, o que significa que ela
+      \xE9 inversamente proporcional \xE0 pot\xEAncia: quanto maior a resist\xEAncia,
+      menor ser\xE1 a pot\xEAncia."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Como a tens\xE3o est\xE1 elevada ao quadrado (U\xB2), pequenas altera\xE7\xF5es
+      na tens\xE3o da fonte provocam grandes altera\xE7\xF5es na pot\xEAncia!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: FormulasPanel_Button
+  - speakerName: GatoWatt
+    text: "A nossa janela flutuante est\xE1 ativa, mostrando a f\xF3rmula P = U\xB2
+      / R com os valores calculados em tempo real conforme voc\xEA monta o circuito."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Para fechar o N\xEDvel 2 com chave de ouro, seu desafio \xE9 montar um
+      circuito para acender a l\xE2mpada com sua intensidade m\xE1xima!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Identifique a pot\xEAncia nominal da l\xE2mpada, ajuste os componentes
+      e monitore a janela flutuante. \xC9 com voc\xEA!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 

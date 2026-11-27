@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MenuInicial/MenuInicial.unity
+    guid: 7d81628497fb936428094c893e47d5d2
+  - enabled: 1
+    path: Assets/Scenes/MenuInicial/Shop.unity
+    guid: c5f73b4c0bca257439305f1df8210a5a
+  - enabled: 1
+    path: Assets/Scenes/MenuInicial/FreeDraw.unity
+    guid: 7dc7b24d14d6fae41a48054870a9f150
+  - enabled: 1
+    path: Assets/Scenes/Level 1/N1_F1.unity
+    guid: 5dccb7b0ee6ec684e8833c16f1ef5d10
+  - enabled: 1
+    path: Assets/Scenes/Level 1/N1_F2.unity
+    guid: 92fa793dc48258d469690eea1262391e
+  - enabled: 1
+    path: Assets/Scenes/Level 1/N1_F3.unity
+    guid: 592ce5b1e889e7949b10d4677ffbbba8
+  - enabled: 1
+    path: Assets/Scenes/Level 2/N2_F1.unity
+    guid: afda1324868fcfc47b7cf39306be3ad0
+  - enabled: 1
+    path: Assets/Scenes/Level 2/N2_F2.unity
+    guid: f20ecf43a5411614fb5606998399b27e
+  - enabled: 1
+    path: Assets/Scenes/Level 2/N2_F3.unity
+    guid: db7dc8aeeb7546f46954f04497c908bb
+  - enabled: 1
+    path: Assets/Scenes/Level 3/N3_F1.unity
+    guid: f58a6d22c6cfd9e47a2f50313095ede7
+  - enabled: 1
+    path: Assets/Scenes/Level 3/N3_F2.unity
+    guid: 9dcfd363ea3f21147a831c534b292afd
+  - enabled: 1
+    path: Assets/Scenes/Level 3/N3_F3.unity
+    guid: cef35e5b5e741184bb889647b6ea6253
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0

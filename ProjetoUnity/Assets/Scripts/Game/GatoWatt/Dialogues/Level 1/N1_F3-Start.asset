@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddc0f64c466724c44a506ca756b4d736, type: 3}
+  m_Name: N1_F3-Start
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  sequenceName: N1_F3-Start
+  lines:
+  - speakerName: GatoWatt
+    text: "Hora de dar novas op\xE7\xF5es e rotas para a nossa corrente el\xE9trica!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: Vamos construir um Circuito em Paralelo.
+    mascotExpression: {fileID: 2072435314976881342, guid: 3d11cc17c2f97fd4f9de796184d89194, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Diferente do circuito em s\xE9rie, a liga\xE7\xE3o em paralelo oferece
+      m\xFAltiplos caminhos para a energia fluir."
+    mascotExpression: {fileID: 2072435314976881342, guid: 3d11cc17c2f97fd4f9de796184d89194, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "A corrente se divide ao longo do circuito, permitindo que cada l\xE2mpada
+      funcione em seu pr\xF3prio ramal."
+    mascotExpression: {fileID: 2072435314976881342, guid: 3d11cc17c2f97fd4f9de796184d89194, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Seu objetivo \xE9 acender duas l\xE2mpadas conectadas em paralelo!"
+    mascotExpression: {fileID: 2072435314976881342, guid: 3d11cc17c2f97fd4f9de796184d89194, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Use os fios para ramificar o circuito e criar caminhos alternativos para
+      cada uma das l\xE2mpadas."
+    mascotExpression: {fileID: 2072435314976881342, guid: 3d11cc17c2f97fd4f9de796184d89194, type: 3}
+    highlightTargetID: 

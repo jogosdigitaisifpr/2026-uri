@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddc0f64c466724c44a506ca756b4d736, type: 3}
+  m_Name: N1_F2-Start
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  sequenceName: N1_F2-Start
+  lines:
+  - speakerName: GatoWatt
+    text: "Bem-vindo de volta ao laborat\xF3rio! Agora que voc\xEA j\xE1 domina o
+      circuito simples, vamos avan\xE7ar."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Nesta etapa, voc\xEA vai aprender sobre o Circuito em S\xE9rie."
+    mascotExpression: {fileID: 2072435314976881342, guid: 3d11cc17c2f97fd4f9de796184d89194, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Na liga\xE7\xE3o em s\xE9rie, os componentes s\xE3o conectados em fila,
+      um logo ap\xF3s o outro."
+    mascotExpression: {fileID: 2072435314976881342, guid: 3d11cc17c2f97fd4f9de796184d89194, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Isso significa que a corrente el\xE9trica possui apenas um \xFAnico caminho
+      poss\xEDvel para percorrer do in\xEDcio ao fim."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Seu desafio nesta fase \xE9 acender duas l\xE2mpadas conectadas em s\xE9rie!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Lembre-se de organizar os fios para que a corrente el\xE9trica passe obrigatoriamente
+      pela primeira l\xE2mpada e depois siga para a segunda."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 

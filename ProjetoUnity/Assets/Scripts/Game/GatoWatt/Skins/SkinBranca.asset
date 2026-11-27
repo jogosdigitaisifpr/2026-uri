@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 337a3dc9c8b7aa545957f4d9bfaa6ddc, type: 3}
+  m_Name: SkinBranca
+  m_EditorClassIdentifier: Assembly-CSharp::MascotSkin
+  SkinName: Branca
+  price: 2
+  shopSprite: {fileID: -8828830509020666166, guid: 89c1f60fec398c645914c055317e2885, type: 3}
+  pose1: {fileID: -4933880337069458897, guid: 6f1c2a8b84368a34ba085a888fdfd302, type: 3}
+  pose2: {fileID: 2771186038540079613, guid: 44fe338652ef40f4ebd6029eee92244c, type: 3}
+  pose3: {fileID: 665901053819098111, guid: 1af39e96b06bd2648ba49cf434dbf115, type: 3}

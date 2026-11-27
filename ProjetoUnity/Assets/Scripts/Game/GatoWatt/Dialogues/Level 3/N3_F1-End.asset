@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddc0f64c466724c44a506ca756b4d736, type: 3}
+  m_Name: N3_F1-End
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  sequenceName: N2_F1-End
+  lines:
+  - speakerName: GatoWatt
+    text: "Fant\xE1stico! Voc\xEA percebeu como a aplica\xE7\xE3o das Leis de Kirchhoff
+      facilita a an\xE1lise do comportamento da corrente nos n\xF3s e ramos do circuito?"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Mas o que acontece quando colocamos mais de uma fonte de tens\xE3o associadas
+      em s\xE9rie no nosso circuito?"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Prepare-se, pois na pr\xF3xima fase vamos aprender sobre fontes de tens\xE3o
+      em s\xE9rie!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 

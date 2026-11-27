@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddc0f64c466724c44a506ca756b4d736, type: 3}
+  m_Name: N1_F3-End
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  sequenceName: N1_F3-End
+  lines:
+  - speakerName: GatoWatt
+    text: "Espetacular! Voc\xEA dominou a liga\xE7\xE3o em paralelo e acendeu as
+      l\xE2mpadas com maestria!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Agora voc\xEA entende perfeitamente a diferen\xE7a entre ter um caminho
+      \xFAnico sequencial e ter m\xFAltiplos caminhos independentes."
+    mascotExpression: {fileID: 2072435314976881342, guid: 3d11cc17c2f97fd4f9de796184d89194, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Continue explorando e praticando, pois novos e empolgantes desafios de
+      eletrodin\xE2mica surgir\xE3o muito em breve!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 

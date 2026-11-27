@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddc0f64c466724c44a506ca756b4d736, type: 3}
+  m_Name: N3_F2-Start
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  sequenceName: N2_F1-Start
+  lines:
+  - speakerName: GatoWatt
+    text: "Seja bem-vindo \xE0 Fase 2 do N\xEDvel 3! Agora que voc\xEA j\xE1 compreende
+      malhas e n\xF3s, vamos estudar o comportamento das fontes de energia."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Nesta fase, vamos aprender a trabalhar com fontes de tens\xE3o associadas
+      em s\xE9rie."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Quando conectamos fontes em s\xE9rie com os polos orientados na mesma
+      dire\xE7\xE3o \u2014 polo positivo ligado ao polo negativo \u2014, suas tens\xF5es
+      se somam, aumentando a tens\xE3o total fornecida."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Por outro lado, se os polos estiverem em dire\xE7\xF5es opostas \u2014
+      positivo com positivo ou negativo com negativo \u2014, as tens\xF5es se subtraem!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Quando h\xE1 polaridades opostas, a fonte de maior tens\xE3o impulsiona
+      o circuito, enquanto a fonte de menor tens\xE3o atua em oposi\xE7\xE3o, absorvendo
+      energia ou reduzindo a for\xE7a do fluxo el\xE9trico."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Note um detalhe importante: assim como acontece na associa\xE7\xE3o de
+      resistores em s\xE9rie, conectar fontes em s\xE9rie aumenta a tens\xE3o dispon\xEDvel,
+      mas n\xE3o altera a capacidade de corrente do circuito por si s\xF3."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: FormulasPanel_Button
+  - speakerName: GatoWatt
+    text: "Seu desafio \xE9 montar um circuito com duas malhas contendo duas fontes
+      em s\xE9rie e fazer duas l\xE2mpadas, uma em cada malha, atingirem a intensidade
+      m\xE1xima."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Verifique a orienta\xE7\xE3o das fontes e utilize o amper\xEDmetro para
+      ajustar os valores. Boa sorte!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 

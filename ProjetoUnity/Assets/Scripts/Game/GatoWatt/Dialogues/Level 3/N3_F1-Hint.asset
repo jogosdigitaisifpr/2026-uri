@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddc0f64c466724c44a506ca756b4d736, type: 3}
+  m_Name: N3_F1-Hint
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  sequenceName: N1_F3-Hint
+  lines:
+  - speakerName: GatoWatt
+    text: "Para come\xE7ar, monte a estrutura de duas malhas criando dois caminhos
+      fechados que se encontram em dois n\xF3s e compartilham um ramo comum no meio."
+    mascotPose: 1
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Para cumprir todas as metas do painel de objetivos, organize as l\xE2mpadas
+      combinando o que voc\xEA j\xE1 domina: posicione duas l\xE2mpadas em sequ\xEAncia
+      no mesmo trecho (em s\xE9rie) e outras em caminhos separados ligados aos mesmos
+      n\xF3s (em paralelo)."
+    mascotPose: 1
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Lembre-se da Lei dos N\xF3s de Kirchhoff: a corrente el\xE9trica se divide
+      nos pontos de encontro! Ajuste a tens\xE3o da fonte para garantir que todas
+      as l\xE2mpadas recebam energia suficiente para acender."
+    mascotPose: 1
+    highlightTargetID: 

@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddc0f64c466724c44a506ca756b4d736, type: 3}
+  m_Name: N2_F1-Start
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  sequenceName: N2_F1-Start
+  lines:
+  - speakerName: GatoWatt
+    text: "Que bom ter voc\xEA de volta! Agora que voc\xEA j\xE1 sabe como montar
+      circuitos, vamos para o N\xEDvel 2 explorar a Pot\xEAncia El\xE9trica!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Quando voc\xEA altera os valores dos componentes no circuito, a intensidade
+      da luz da l\xE2mpada muda no mesmo instante."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Para entender como essa energia \xE9 entregue, apresento a nossa primeira
+      f\xF3rmula: P = I \xD7 U."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "O \"P\" representa a Pot\xEAncia, o \"I\" \xE9 a corrente el\xE9trica
+      e o \"U\" \xE9 a tens\xE3o da fonte. Isso significa que a pot\xEAncia depende
+      diretamente tanto da corrente quanto da tens\xE3o!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Ao clicar na l\xE2mpada, voc\xEA pode visualizar a Pot\xEAncia Nominal
+      dela, que \xE9 o valor necess\xE1rio para acend\xEA-la com brilho m\xE1ximo
+      sem danific\xE1-la."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Veja tamb\xE9m este bot\xE3o, ele abre uma janela flutuante que exibe
+      a f\xF3rmula de pot\xEAncia que vamos trabalhar na fase."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: FormulasPanel_Button
+  - speakerName: GatoWatt
+    text: "Os valores dentro dessa janela s\xE3o atualizados em tempo real conforme
+      voc\xEA constr\xF3i e altera o circuito, permitindo observar exatamente como
+      cada mudan\xE7a interfere na pot\xEAncia."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Agora \xE9 com voc\xEA! Seu desafio \xE9 montar um circuito para fazer
+      a l\xE2mpada atingir sua intensidade m\xE1xima."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Identifique a pot\xEAncia nominal da l\xE2mpada, ajuste os componentes
+      e acompanhe a janela flutuante da f\xF3rmula. M\xE3os \xE0 obra!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{49ab608b-a7c8-45c6-9920-04e93690a8d8}">
+		<property name="assetPath">
+			<value>gatorosnando2.mp3</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.1232653061224489</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{74ede22f-d50c-4a03-af81-8bf06df41c7f}</destination>
+		</relationship>
+	</object>
+</objects>

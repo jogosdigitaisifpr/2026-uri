@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddc0f64c466724c44a506ca756b4d736, type: 3}
+  m_Name: N1_F2-Hint
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  sequenceName: N1_F2-Hint
+  lines:
+  - speakerName: GatoWatt
+    text: "Pense no circuito em s\xE9rie como uma estrada de pista \xFAnica: a corrente
+      el\xE9trica precisa ter apenas um \xFAnico caminho para percorrer do in\xEDcio
+      ao fim."
+    mascotPose: 0
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Para acender as duas l\xE2mpadas em s\xE9rie, conecte-as em sequ\xEAncia
+      \u2014 a sa\xEDda da primeira l\xE2mpada deve ser ligada diretamente na entrada
+      da segunda antes de o fio retornar para a fonte."
+    mascotPose: 1
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Confira se n\xE3o h\xE1 caminhos alternativos dividindo a energia e certifique-se
+      de que todo o circuito esteja fechado para a corrente circular!"
+    mascotPose: 1
+    highlightTargetID: 

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddc0f64c466724c44a506ca756b4d736, type: 3}
+  m_Name: N3_F3-End
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  sequenceName: N2_F1-End
+  lines:
+  - speakerName: GatoWatt
+    text: "Sensacional! Voc\xEA concluiu a Fase 3 com perfei\xE7\xE3o, associando
+      as fontes em paralelo e acendendo a l\xE2mpada no ramo comum!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Agora voc\xEA domina o funcionamento de circuitos de duas malhas, a an\xE1lise
+      de n\xF3s e ramos com as Leis de Kirchhoff, e o comportamento de fontes em
+      s\xE9rie e paralelo."
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Voc\xEA demonstrou uma excelente evolu\xE7\xE3o na compreens\xE3o da eletrodin\xE2mica
+      ao longo de todos estes desafios!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 
+  - speakerName: GatoWatt
+    text: "Continue explorando e praticando no nosso laborat\xF3rio, pois novos e
+      incr\xEDveis desafios surgir\xE3o futuramente!"
+    mascotExpression: {fileID: 7798053570198247007, guid: d74cc47a1a7fdb74593f589e12137067, type: 3}
+    highlightTargetID: 

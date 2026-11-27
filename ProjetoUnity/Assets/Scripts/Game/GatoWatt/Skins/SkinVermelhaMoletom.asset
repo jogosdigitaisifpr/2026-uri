@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 337a3dc9c8b7aa545957f4d9bfaa6ddc, type: 3}
+  m_Name: SkinVermelhaMoletom
+  m_EditorClassIdentifier: Assembly-CSharp::MascotSkin
+  SkinName: Vermelha Moletom
+  price: 3
+  shopSprite: {fileID: -5233344277497444287, guid: e23d8952110592843970281634682ff1, type: 3}
+  pose1: {fileID: -7063332938565136749, guid: 4276f9dff120f7f4f9c7190e33c39782, type: 3}
+  pose2: {fileID: -4243311254665676026, guid: 994eb6ea3cf5a2a49b1853922af436c4, type: 3}
+  pose3: {fileID: 4257589611313181893, guid: a3cdd109def6a704da3197073f9a2613, type: 3}
